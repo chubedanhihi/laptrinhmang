@@ -1,0 +1,16 @@
+# Compiled output
+out/
+target/
+*.class
+
+# Runtime WAL data
+data/
+*.wal
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
