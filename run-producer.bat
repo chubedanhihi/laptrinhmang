@@ -1,2 +1,3 @@
 @echo off
-java -cp out com.messageflow.client.demo.ProducerApp 127.0.0.1 9001
+cd /d "%~dp0"
+java -cp out com.messageflow.client.ProducerUI
